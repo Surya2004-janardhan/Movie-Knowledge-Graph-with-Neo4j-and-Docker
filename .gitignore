@@ -1,2 +1,14 @@
 .env
 task-requirements.txt
+
+data/
+logs/
+
+# Neo4j runtime files
+*.db
+*.id
+*.log
+checkpoint.*
+database_lock
+store_lock
+id-buffer.tmp.*
